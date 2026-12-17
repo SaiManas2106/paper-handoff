@@ -1,0 +1,34 @@
+.print-sheet { display: none; }
+
+@page { margin: 12mm; }
+
+@media print {
+  html, body { background: white; color: black; }
+  .screen { display: none; }
+  .print-sheet { display: block; font-size: 11pt; line-height: 1.35; }
+  .role-card { border: 1.25pt solid; border-radius: 3mm; padding: 8mm; break-inside: avoid; }
+  .role-card header, .card-title { display: flex; align-items: center; justify-content: space-between; gap: 3mm; }
+  .role-card header { font-size: 10pt; padding-bottom: 3mm; border-bottom: .75pt solid; }
+  .card-title { margin: 5mm 0 3mm; }
+  .card-title p, .role-card dt {
+    font-size: 9pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+  }
+  .card-title h1 { font: 630 21pt/1.25 "Source Serif", Georgia, serif; letter-spacing: -.04em; }
+  .card-title strong { font: bold 11pt monospace; white-space: nowrap; }
+  .role-card dl {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2mm;
+    border-block: .75pt solid;
+    padding: 4mm 0;
+    margin: 5mm 0;
+  }
+  .role-card dd { margin-top: 1mm; font-size: 12pt; font-weight: 650; }
+  .instruction { font-weight: 600; }
+  .role-card footer { margin-top: 5mm; font-size: 9.5pt; }
+  .cut { display: flex; align-items: center; gap: 2mm; height: 13mm; }
+  .cut::after { content: ''; flex: 1; border-top: .8pt dashed; }
+}

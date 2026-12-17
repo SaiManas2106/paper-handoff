@@ -1,0 +1,10 @@
+.github/
+docs/
+output/
+test-results/
+playwright-report/
+tests/
+playwright.config.mjs
+README.md
+*.log
+.env*
