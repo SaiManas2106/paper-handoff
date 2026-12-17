@@ -8,7 +8,11 @@ The Front Desk leaves a room-change note on paper. The Events Team waits for a T
 
 Paper Handoff compares what one team will send with what the other expects during an IT outage. Once both entries agree on an available route, the reviewer can print two role cards from a single checked record.
 
-[![The Room change review shows the two teams’ choices, a channel mismatch and an unavailable Teams warning.](docs/review.png)](https://paper-handoff.vercel.app/)
+## Room change walkthrough
+
+**[Watch the 20-second recording in 1080p](https://paper-handoff.vercel.app/room-change.mp4)** · [View a still screenshot](docs/review.png)
+
+[![Room change demo. The receiver switches from Teams to Paper, chooses the wrong desk, then matches the sender at Front Desk. Chrome previews both role cards on one sheet.](docs/room-change.gif)](https://paper-handoff.vercel.app/room-change.mp4)
 
 ## Try it in 20 seconds
 
@@ -16,8 +20,8 @@ Open [Paper Handoff](https://paper-handoff.vercel.app/), select **Reset demo** a
 
 | Time | What to do | What to say |
 | --- | --- | --- |
-| 0–5 s | Show **Room change**. | “The Front Desk uses paper. The Events Team expects Teams, which is down.” |
-| 5–10 s | Under **Receiver**, choose **Paper**, then **Events Desk**. | “Now they agree on paper, but they’re using different desks.” |
+| 0–4 s | Show **Room change**. | “The Front Desk uses paper. The Events Team expects Teams, which is down.” |
+| 4–10 s | Under **Receiver**, choose **Paper**, then **Events Desk**. | “Now they agree on paper, but they’re using different desks.” |
 | 10–14 s | Set the receiver’s destination to **Front Desk**. | “Both teams now agree on where to leave the note.” |
 | 14–20 s | Select **Print role cards**. | “The sender and receiver each get a card with the same route, ID and revision.” |
 
@@ -76,7 +80,9 @@ npm run preview
 
 [GitHub Actions](.github/workflows/checks.yml) runs the unit tests, production build and browser checks on pushes to `main` and on pull requests.
 
-The browser suite captures screenshots and produces A4 and Letter PDFs in `test-results/`. Both layouts were visually checked for two matching cards on one page. The suite intercepts the print request and checks Chrome’s print rendering. Native print-dialog behavior, physical printers, other browsers and real mobile hardware remain unverified.
+The browser suite captures screenshots and produces A4 and Letter PDFs in `test-results/`. Both layouts were visually checked for two matching cards on one page. The suite intercepts the print request and checks Chrome’s print rendering.
+
+The [walkthrough](#room-change-walkthrough) was recorded separately on the live site. It shows Chrome’s native **Save as PDF** preview on A4, followed by a close-up of the two cards from that preview. Physical printers, other browsers and real mobile hardware remain unverified.
 
 ## Deploy on Vercel
 
