@@ -3,7 +3,7 @@ dist/
 output/
 test-results/
 playwright-report/
-.vercel/
+.vercel
 .env
 .env.*
 *.log

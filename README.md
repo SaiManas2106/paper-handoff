@@ -1,6 +1,6 @@
 # Paper Handoff
 
-[![Checks](https://github.com/SaiManas2106/paper-handoff/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/SaiManas2106/paper-handoff/actions/workflows/checks.yml)
+[![Checks](https://github.com/SaiManas2106/paper-handoff/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/SaiManas2106/paper-handoff/actions/workflows/checks.yml) &nbsp; **[Try the live demo](https://paper-handoff.vercel.app/)** · [Sample role cards (PDF)](docs/room-change.pdf) · [Mobile screenshot](docs/mobile.png)
 
 **Fictional drill demo** · React · TypeScript · Vite
 
@@ -8,13 +8,11 @@ The Front Desk leaves a room-change note on paper. The Events Team waits for a T
 
 Paper Handoff compares what one team will send with what the other expects during an IT outage. Once both entries agree on an available route, the reviewer can print two role cards from a single checked record.
 
-[View the printable cards (PDF)](docs/room-change.pdf) · [Mobile screenshot](docs/mobile.png) · [Run locally](#run-locally)
-
-![The Room change review shows the two teams’ choices, a channel mismatch and an unavailable Teams warning.](docs/review.png)
+[![The Room change review shows the two teams’ choices, a channel mismatch and an unavailable Teams warning.](docs/review.png)](https://paper-handoff.vercel.app/)
 
 ## Try it in 20 seconds
 
-Select **Reset demo** and leave the sender’s entry unchanged.
+Open [Paper Handoff](https://paper-handoff.vercel.app/), select **Reset demo** and leave the sender’s entry unchanged.
 
 | Time | What to do | What to say |
 | --- | --- | --- |

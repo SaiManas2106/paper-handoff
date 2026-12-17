@@ -1,4 +1,6 @@
 .github/
+dist/
+node_modules/
 docs/
 output/
 test-results/
